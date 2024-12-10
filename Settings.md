@@ -1,5 +1,3 @@
-# Settings
-
 The system configuration for a CMMV project is managed through a ``.cmmv.config.js`` file in the root directory. This file defines various settings, such as:
 
 * **Server Settings:** Configures the host and port for the application.
