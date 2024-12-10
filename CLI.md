@@ -1,5 +1,3 @@
-# CLI
-
 The CMMV CLI simplifies project initialization by providing an interactive way to create a new project with customizable configurations. Below is the updated documentation for using the CLI to generate a CMMV project.
 
 ## Getting Started
