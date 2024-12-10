@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="[assets/logo_CMMV2_icon.png](https://raw.githubusercontent.com/andrehrferreira/docs.cmmv.io/main/public/assets/logo_CMMV2_icon.png)" width="300" alt="CMMV Logo" />
+  <img src="https://raw.githubusercontent.com/andrehrferreira/docs.cmmv.io/main/public/assets/logo_CMMV2_icon.png" width="300" alt="CMMV Logo" />
 </p>
 <p align="center">Contract-Model-Model-View (CMMV) <br/> Building scalable and modular applications using contracts.</p>
 <div class="flex flex-container">
